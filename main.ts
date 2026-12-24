@@ -1,3 +1,8 @@
+// Lantern Vale — Mimi's Grand Errand, entered for the make.fun open world bounty.
+// The game itself is one self-contained file, game/index.html: a white cat crosses
+// a whole valley on foot and by scooter, lighting lanterns for the festival.
+// This entrypoint (Node 22, standard library only) hands that game in: it copies
+// game/ and screenshots/ to /output and writes the dossier the judge reads.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
